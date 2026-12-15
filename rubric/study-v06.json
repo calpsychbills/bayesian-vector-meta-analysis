@@ -1,0 +1,221 @@
+{
+  "version": "0.6-study-draft",
+  "scope": "parallel-group randomized intervention trials; specific outcome and estimand",
+  "status": "custom experimental instrument; not historical recovered anchors or official GRADE/RoB 2",
+  "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/21247734/",
+    "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+  ],
+  "criteria": [
+    {
+      "id": "study_design",
+      "label": "Study design",
+      "level": "study",
+      "anchors": {
+        "0": "Design is appropriate for target estimand",
+        "-1": "Minor design constraint without material distortion",
+        "-2": "Limited design mismatch",
+        "-3": "Design mismatch plausibly biases estimate",
+        "-4": "Major design limitation likely distorts estimate",
+        "-5": "Design cannot support the claimed comparison"
+      }
+    },
+    {
+      "id": "randomization",
+      "label": "Randomization",
+      "level": "study",
+      "anchors": {
+        "0": "Credible random sequence",
+        "-1": "Minor documented implementation lapse",
+        "-2": "Limited predictability of sequence",
+        "-3": "Substantial possibility of nonrandom assignment",
+        "-4": "Evidence of systematic nonrandom assignment",
+        "-5": "Assignment manipulated with critical consequences"
+      }
+    },
+    {
+      "id": "allocation_concealment",
+      "label": "Allocation concealment",
+      "level": "study",
+      "anchors": {
+        "0": "Assignment concealed until enrollment",
+        "-1": "Isolated lapse unlikely to affect enrollment",
+        "-2": "Limited opportunity for foreknowledge",
+        "-3": "Recruiters could plausibly influence assignment",
+        "-4": "Substantial evidence of compromised concealment",
+        "-5": "Documented manipulation undermines comparison"
+      }
+    },
+    {
+      "id": "participant_blinding",
+      "label": "Participant blinding",
+      "level": "study",
+      "anchors": {
+        "0": "Masked or awareness unlikely to bias result",
+        "-1": "Minor awareness-related concern",
+        "-2": "Awareness plausibly affects some behavior",
+        "-3": "Awareness could materially alter outcome or care",
+        "-4": "Differential behavior likely distorts result",
+        "-5": "Awareness-related behavior undermines interpretation"
+      }
+    },
+    {
+      "id": "personnel_blinding",
+      "label": "Personnel blinding",
+      "level": "study",
+      "anchors": {
+        "0": "Masked or knowledge unlikely to affect care",
+        "-1": "Isolated awareness-related lapse",
+        "-2": "Limited differential care plausible",
+        "-3": "Knowledge could materially alter care",
+        "-4": "Differential care likely distorts estimate",
+        "-5": "Knowledge-driven treatment differences undermine comparison"
+      }
+    },
+    {
+      "id": "assessor_blinding",
+      "label": "Outcome assessor blinding",
+      "level": "study",
+      "anchors": {
+        "0": "Masked or measurement resistant to awareness",
+        "-1": "Minor assessor awareness concern",
+        "-2": "Limited subjective influence plausible",
+        "-3": "Knowledge could materially influence measurement",
+        "-4": "Differential assessment likely distorts result",
+        "-5": "Outcome assessment systematically distorted"
+      }
+    },
+    {
+      "id": "baseline_comparability",
+      "label": "Baseline comparability",
+      "level": "study",
+      "anchors": {
+        "0": "No meaningful evidence of allocation imbalance",
+        "-1": "Minor imbalance unlikely consequential",
+        "-2": "Limited prognostic imbalance",
+        "-3": "Important imbalance plausibly affects estimate",
+        "-4": "Major imbalance likely distorts estimate",
+        "-5": "Severe imbalance undermines comparison"
+      }
+    },
+    {
+      "id": "confounding_control",
+      "label": "Confounding control",
+      "level": "study",
+      "anchors": {
+        "0": "Relevant confounding adequately controlled by design or analysis",
+        "-1": "Minor residual concern",
+        "-2": "Limited residual confounding plausible",
+        "-3": "Important confounder insufficiently addressed",
+        "-4": "Major uncontrolled confounding likely consequential",
+        "-5": "Confounding prevents credible interpretation"
+      }
+    },
+    {
+      "id": "intervention_fidelity",
+      "label": "Intervention fidelity",
+      "level": "study",
+      "anchors": {
+        "0": "Deviations unlikely to bias target estimand",
+        "-1": "Minor deviations unlikely consequential",
+        "-2": "Limited differential deviations",
+        "-3": "Material deviations plausibly bias estimate",
+        "-4": "Substantial differential deviations likely bias estimate",
+        "-5": "Intervention contrast undermined by deviations"
+      }
+    },
+    {
+      "id": "comparator_appropriateness",
+      "label": "Comparator appropriateness",
+      "level": "study",
+      "anchors": {
+        "0": "Comparator supports target contrast",
+        "-1": "Minor comparator limitation",
+        "-2": "Limited mismatch or contamination",
+        "-3": "Comparator mismatch materially threatens contrast",
+        "-4": "Major contamination or inappropriate comparison",
+        "-5": "Comparator cannot support intended contrast"
+      }
+    },
+    {
+      "id": "outcome_measurement",
+      "label": "Outcome measurement",
+      "level": "study",
+      "anchors": {
+        "0": "Valid comparable measurement across groups",
+        "-1": "Minor measurement limitation",
+        "-2": "Limited differential measurement concern",
+        "-3": "Material measurement bias plausible",
+        "-4": "Measurement likely substantially distorts estimate",
+        "-5": "Measurement cannot credibly represent target result"
+      }
+    },
+    {
+      "id": "attrition",
+      "label": "Attrition",
+      "level": "study",
+      "anchors": {
+        "0": "Loss unlikely to bias result",
+        "-1": "Minor loss with little plausible impact",
+        "-2": "Loss creates limited plausible concern",
+        "-3": "Differential or outcome-related loss could matter",
+        "-4": "Substantial informative loss likely biases result",
+        "-5": "Loss undermines interpretation"
+      }
+    },
+    {
+      "id": "missing_data_management",
+      "label": "Missing-data management",
+      "level": "study",
+      "anchors": {
+        "0": "Handling appropriate for plausible missingness",
+        "-1": "Minor analytic limitation",
+        "-2": "Limited sensitivity to missingness assumptions",
+        "-3": "Important missingness assumptions unsupported",
+        "-4": "Handling likely creates substantial bias",
+        "-5": "Missing-data method makes estimate uninterpretable"
+      }
+    },
+    {
+      "id": "statistical_analysis",
+      "label": "Statistical analysis",
+      "level": "study",
+      "anchors": {
+        "0": "Analysis appropriate for design and estimand",
+        "-1": "Minor analytic deviation unlikely consequential",
+        "-2": "Limited model or analysis concern",
+        "-3": "Material violation plausibly biases estimate",
+        "-4": "Major analytic error likely distorts estimate",
+        "-5": "Analysis cannot support reported inference"
+      }
+    },
+    {
+      "id": "selective_reporting",
+      "label": "Selective reporting",
+      "level": "study",
+      "anchors": {
+        "0": "Result consistent with prespecified eligible analyses",
+        "-1": "Minor documented deviation unlikely consequential",
+        "-2": "Limited flexibility with plausible selection concern",
+        "-3": "Result-dependent selection plausible and material",
+        "-4": "Strong evidence of selective result reporting",
+        "-5": "Documented selection undermines result"
+      }
+    },
+    {
+      "id": "stopping_rules",
+      "label": "Stopping rules",
+      "level": "study",
+      "anchors": {
+        "0": "No problematic stopping or appropriate prespecified rules",
+        "-1": "Minor monitoring limitation",
+        "-2": "Limited concern about stopping decisions",
+        "-3": "Stopping could materially exaggerate estimate",
+        "-4": "Inappropriate outcome-driven stopping likely distorts estimate",
+        "-5": "Stopping process critically undermines inference"
+      }
+    }
+  ],
+  "applicability": "All 16 considered for parallel RCTs. Masking not feasible is not automatically bias: assess consequence. No missing data or early stopping can justify zero if documented. Unclear or genuinely inapplicable = null; no normalization until complete. Other designs require separate validated profile.",
+  "caution": "Equal ordinal increments, overlapping criteria and equal weighting are experimental. Do not map score to official GRADE."
+}
