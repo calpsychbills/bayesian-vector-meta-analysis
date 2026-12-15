@@ -18,3 +18,6 @@ New 16-item parallel RCT profile and 96 proposed anchors implemented; PDF and ev
 
 ## Secondary optical review
 Add independent visual transcription as fallback for sparse PDF text and optional cross-check for important statistics, tables and methodological evidence. Browser flags and comparison audit implemented; external AI/OCR or human transcription imported manually. No automatic acceptance or paid API. Validate both paths on real papers, including scans, tables and ambiguous outcome labels.
+
+## Phase 7 and 8 — workspace and site
+Unified IndexedDB inventory, verified study records, 3D projection, methodological heatmap, HTML report, conventional and Bayesian summary metrics implemented. Shared responsive site skin and navigation applied across tools; methodology, validation and quick-start pages added. Next gate: verify deployment and browser end-to-end workflow, run current tests, confirm benchmarks and independently validate real studies. No validated cumulative certainty metric yet.
