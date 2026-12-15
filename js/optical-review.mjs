@@ -1,0 +1,6 @@
+// Independent transcription comparison; never accepts values automatically.
+export function pageFlags(pages){return pages.map(({page,text})=>({page,characters:text.trim().length,review:text.trim().length<100,reason:text.trim().length===0?'empty text layer':text.trim().length<100?'sparse text layer (heuristic)':'optional independent validation'}));}
+const filled=x=>typeof x==='string'&&x.trim().length>0;
+export function compareReview(a,b){for(const x of [a,b]){if(!x||![x.study_id,x.outcome,x.timepoint,x.comparison,x.field,x.scale,x.locator,x.source].every(filled)||!Number.isFinite(x.value)||!['=','<','>','≤','≥'].includes(x.operator))throw Error('Complete numeric transcription, operator and context required');}
+if(a.source!=='text-layer'||!['optical-ai','optical-human','ocr'].includes(b.source))throw Error('Distinct text and optical source labels required');
+const fields=['study_id','outcome','timepoint','comparison','field','scale'];const mismatch=fields.filter(k=>a[k]!==b[k]);if(mismatch.length)return {status:'context mismatch',fields:mismatch,accepted:false};const agree=a.operator===b.operator&&a.value===b.value;return {status:agree?'transcription agreement':'disagreement',difference:b.value-a.value,operatorMatch:a.operator===b.operator,accepted:false,requiresHumanReview:true,text:a,optical:b};}
