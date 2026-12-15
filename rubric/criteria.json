@@ -1,0 +1,116 @@
+{
+  "version": "0.4-draft",
+  "status": "experimental; historical names recovered; anchors proposed, not recovered",
+  "score_range": [
+    -5,
+    0
+  ],
+  "criteria": [
+    {
+      "id": "randomization",
+      "label": "Randomization",
+      "level": "study",
+      "guidance": "Assess allocation sequence and concealment; distinguish nonrandomized design from absent reporting."
+    },
+    {
+      "id": "blinding",
+      "label": "Blinding",
+      "level": "study",
+      "guidance": "Assess participant, personnel and outcome-assessor masking where relevant; consider susceptibility of outcome to knowledge of assignment."
+    },
+    {
+      "id": "missing_data",
+      "label": "Missing data",
+      "level": "study",
+      "guidance": "Assess attrition, missing outcome data, differential loss and handling assumptions."
+    },
+    {
+      "id": "heterogeneity",
+      "label": "Heterogeneity",
+      "level": "body",
+      "guidance": "Assess between-study heterogeneity using the matched evidence body; do not infer from a single study."
+    },
+    {
+      "id": "population",
+      "label": "Population",
+      "level": "study",
+      "guidance": "Compare population with prespecified target; identify consequential differences."
+    },
+    {
+      "id": "intervention",
+      "label": "Intervention",
+      "level": "study",
+      "guidance": "Compare intervention or exposure with prespecified target; consider implementation and fidelity."
+    },
+    {
+      "id": "comparator",
+      "label": "Comparator",
+      "level": "study",
+      "guidance": "Compare control/comparator with target question; consider contamination and appropriateness."
+    },
+    {
+      "id": "outcome",
+      "label": "Outcome",
+      "level": "study",
+      "guidance": "Assess outcome validity, reliability, measurement and fit to target outcome."
+    },
+    {
+      "id": "confidence_interval",
+      "label": "Confidence interval",
+      "level": "study",
+      "guidance": "Assess precision against prespecified meaningful benefit/harm thresholds; not significance alone."
+    },
+    {
+      "id": "sample_size",
+      "label": "Sample size",
+      "level": "study",
+      "guidance": "Assess information adequacy against reference effect and design; do not use observed power."
+    },
+    {
+      "id": "registration",
+      "label": "Registration",
+      "level": "study",
+      "guidance": "Compare protocol/registration with reported outcomes, analyses and timing; absence of registration alone does not prove selective reporting."
+    },
+    {
+      "id": "funnel_plot",
+      "label": "Funnel plot",
+      "level": "body",
+      "guidance": "Assess small-study effects only with suitable body-level data; funnel asymmetry is not proof of publication bias."
+    },
+    {
+      "id": "industry_funding",
+      "label": "Industry funding",
+      "level": "study",
+      "guidance": "Assess funder role, conflicts, independence and safeguards; funding source alone is not evidence of bias."
+    },
+    {
+      "id": "missing_studies",
+      "label": "Missing studies",
+      "level": "body",
+      "guidance": "Assess missing evidence from search, registries and reporting patterns across the body."
+    },
+    {
+      "id": "effect_size_variation",
+      "label": "Effect-size variation",
+      "level": "body",
+      "guidance": "Assess variation of effect estimates relative to uncertainty and plausible moderators; overlaps heterogeneity."
+    },
+    {
+      "id": "overall_bias",
+      "label": "Overall bias",
+      "level": "summary",
+      "guidance": "Summarize consequential methodological threats; overlaps individual domains and is not independent."
+    }
+  ],
+  "anchors": {
+    "0": "Documented adequate safeguards / no material concern",
+    "-1": "Minor documented limitation, unlikely material impact",
+    "-2": "Some concern with plausible limited impact",
+    "-3": "Serious limitation with plausible material impact",
+    "-4": "Very serious limitation likely to substantially distort inference",
+    "-5": "Critical documented limitation undermining interpretability"
+  },
+  "missing": "Use null for unclear, not applicable, or unavailable; never score absent evidence as zero.",
+  "note": "Body and summary items cannot be inferred from a single article. Full historical score requires all 16 assessed in the correct context. Do not interpret as pure risk of bias or official GRADE; overlapping domains and equal ordinal increments unvalidated."
+}
