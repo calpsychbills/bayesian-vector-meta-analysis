@@ -15,3 +15,6 @@ Local PDF ingestion, BM25 retrieval, candidate extraction and compact/full evide
 
 ## Phase 6 update
 New 16-item parallel RCT profile and 96 proposed anchors implemented; PDF and evidence workflow connected. Prior rubric retained. Next: unified verified study data transfer, complete report, actual PDF/browser testing and independent validation.
+
+## Secondary optical review
+Add independent visual transcription as fallback for sparse PDF text and optional cross-check for important statistics, tables and methodological evidence. Browser flags and comparison audit implemented; external AI/OCR or human transcription imported manually. No automatic acceptance or paid API. Validate both paths on real papers, including scans, tables and ambiguous outcome labels.
