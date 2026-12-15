@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {summaryMetrics} from '../js/summary-metrics.mjs';
+const make=(effects)=>({rows:effects.map(e=>({vector:[e,.1,null,.5,.2],warnings:[]})),complete:0,bayes:{mean:.4,sd:.1,interval:[.204,.596]},settings:{prior:{tau:0},reference:.3}});
+test('equal effects give zero estimated heterogeneity',()=>{const m=summaryMetrics(make([.4,.4]),{studies:[{},{}]});assert.ok(Math.abs(m.fixedEffect.mean-.4)<1e-12);assert.equal(m.heterogeneity.tau2DL,0);assert.equal(m.heterogeneity.I2,0);assert.equal(m.participants,null);});
+test('heterogeneous effects give positive estimated tau',()=>{const m=summaryMetrics(make([0,1]),{studies:[{},{}]});assert.ok(Math.abs(m.heterogeneity.tau2DL-.46)<1e-12);assert.ok(Math.abs(m.heterogeneity.I2-92)<1e-12);assert.ok(m.bayesian.probabilityPositive>.99);});
+test('single study does not estimate heterogeneity',()=>{const m=summaryMetrics(make([.4]),{studies:[{}]});assert.equal(m.randomEffectsDL,null);assert.equal(m.heterogeneity.I2,null);});
+test('flagged rows excluded',()=>{const a=make([.4,.9]);a.rows[1].warnings=['check'];const m=summaryMetrics(a,{studies:[{},{}]});assert.equal(m.included,1);assert.equal(m.methodological.meanL1,null);});
