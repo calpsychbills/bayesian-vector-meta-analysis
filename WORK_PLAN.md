@@ -12,3 +12,6 @@ No paid API or server required initially. AI applies study-strength rubric only.
 
 ## Phase 5 update
 Local PDF ingestion, BM25 retrieval, candidate extraction and compact/full evidence export implemented. Next: study-only rubric anchors and applicability rules; verified statistical candidate transfer; real PDF benchmarks; compare full-document and retrieval-assisted AI scoring; report generation. No automatic AI API or statistical acceptance.
+
+## Phase 6 update
+New 16-item parallel RCT profile and 96 proposed anchors implemented; PDF and evidence workflow connected. Prior rubric retained. Next: unified verified study data transfer, complete report, actual PDF/browser testing and independent validation.
