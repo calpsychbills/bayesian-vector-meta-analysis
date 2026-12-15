@@ -1,0 +1,83 @@
+{
+  "method": "Exploratory standardized Euclidean distance to unweighted full-sample centroid; population SD per coordinate; bias missing, so compare 2 vs 4 observable coordinates, not full 3 vs 5. Reference power at .3, alpha .05. Target absolute change in DL pooled mean on omission. Spearman descriptive only.",
+  "rows": [
+    {
+      "id": "Au, 2022",
+      "effect": 0.369317143374722,
+      "se": 0.175572502430588,
+      "p": 0.03542189072871323,
+      "power": 0.40092532142119236,
+      "effectOnly": 0.7839622436024017,
+      "two": 1.033862661411164,
+      "four": 2.7981787520807084,
+      "standardizedResidual": 0.9273484078953445,
+      "influence": 0.25092400552628247
+    },
+    {
+      "id": "Basirat, 2022",
+      "effect": 0.970836672687121,
+      "se": 0.339446531255251,
+      "p": 0.004235639097152965,
+      "power": 0.1431543589187391,
+      "effectOnly": 0.3940595650823176,
+      "two": 0.7317461309189162,
+      "four": 1.037457392696404,
+      "standardizedResidual": 0.44089442545265767,
+      "influence": 0.11967414726017211
+    },
+    {
+      "id": "Majidzadeh, 2023",
+      "effect": 4.8607896576852,
+      "se": 0.436891371920846,
+      "p": 9.390219287954533e-29,
+      "power": 0.10552166589335556,
+      "effectOnly": 2.127393212854421,
+      "two": 2.269988380223923,
+      "four": 2.9691916272228345,
+      "standardizedResidual": 2.49774812001975,
+      "influence": 0.6233163937124083
+    },
+    {
+      "id": "Milgrom, 2015b",
+      "effect": 0.566499508697449,
+      "se": 0.308024004109125,
+      "p": 0.06589447681669139,
+      "power": 0.1637367335600113,
+      "effectOnly": 0.6561493819250073,
+      "two": 2.043263964289991,
+      "four": 2.0783721055895517,
+      "standardizedResidual": 0.7566761407930541,
+      "influence": 0.20220965837793958
+    },
+    {
+      "id": "Milgrom, 2016",
+      "effect": 0.828511190386603,
+      "se": 0.318366876910328,
+      "p": 0.009257954596070607,
+      "power": 0.1562733286447032,
+      "effectOnly": 0.4863144031489541,
+      "two": 0.6352721395532166,
+      "four": 0.8011167447295205,
+      "standardizedResidual": 0.5527135254508291,
+      "influence": 0.14958616876713093
+    },
+    {
+      "id": "Otu, 2023",
+      "effect": 1.87666107872929,
+      "se": 0.244307681501427,
+      "p": 1.571780712678858e-14,
+      "power": 0.232799471416266,
+      "effectOnly": 0.1930923809042612,
+      "two": 0.8150644341491174,
+      "four": 1.1473274434940837,
+      "standardizedResidual": 0.26061858620987843,
+      "influence": 0.061218306150981006
+    }
+  ],
+  "scores": {
+    "effectOnly": 1,
+    "two": 0.7142857142857143,
+    "four": 0.7714285714285715,
+    "standardizedResidual": 1
+  }
+}
