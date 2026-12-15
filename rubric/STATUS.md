@@ -1,2 +1,2 @@
-# Rubric status
-16 criteria, deductions 0 through -5. B=-sum/80. Full historical item names, scoring anchors and missing-item rules remain unrecovered. Do not invent them. AI assessment disabled pending recovery.
+# Rubric recovery status — v0.4
+Recovered: historical 16 names and deduction scale 0 through -5, B=-sum/80. The original item-specific anchors and missing-item rules were not recovered. criteria.json contains proposed generic anchors and study/body/summary classifications, not historical text. AI import enabled for research draft use with human review. All 16 rated entries are required for the historical normalization; no imputation or partial normalization. Body-level and summary items may duplicate statistical inputs and other rubric dimensions. Do not interpret the full index as a validated individual study risk of bias or official GRADE. A separate study-only version and empirical validation should be considered before public scientific use.
