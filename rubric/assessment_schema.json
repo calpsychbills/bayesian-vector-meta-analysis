@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "study_id",
+    "outcome",
+    "rubric_version",
+    "assessor",
+    "assessments"
+  ],
+  "properties": {
+    "study_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "outcome": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rubric_version": {
+      "const": "0.4-draft"
+    },
+    "assessor": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assessments": {
+      "type": "array",
+      "minItems": 16,
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "score",
+          "rationale",
+          "locator"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "randomization",
+              "blinding",
+              "missing_data",
+              "heterogeneity",
+              "population",
+              "intervention",
+              "comparator",
+              "outcome",
+              "confidence_interval",
+              "sample_size",
+              "registration",
+              "funnel_plot",
+              "industry_funding",
+              "missing_studies",
+              "effect_size_variation",
+              "overall_bias"
+            ]
+          },
+          "status": {
+            "enum": [
+              "rated",
+              "unclear",
+              "not_applicable",
+              "unavailable"
+            ]
+          },
+          "score": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": -5,
+                "maximum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "const": "rated"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "score": {
+                  "type": "integer"
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "score": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
