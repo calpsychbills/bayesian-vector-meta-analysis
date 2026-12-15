@@ -1,0 +1,49 @@
+{
+  "source": "https://github.com/metapsy-project/data-depression-psyctr/blob/24.0.1/data.csv",
+  "blob": "fc3b4a28291671bd044c5aed3a44b616efe7c562",
+  "selection": "cbt vs cau; post; msd; bdi-2; adul; 8–12 weeks; finite g and positive SE; exclude all records with duplicate study labels",
+  "totalRows": 900,
+  "matchedRows": 10,
+  "excludedDuplicateLabels": [
+    "Milgrom, 2011",
+    "Milgrom, 2021"
+  ],
+  "rows": [
+    [
+      "Au, 2022",
+      0.369317143374722,
+      0.175572502430588,
+      12
+    ],
+    [
+      "Basirat, 2022",
+      0.970836672687121,
+      0.339446531255251,
+      10
+    ],
+    [
+      "Majidzadeh, 2023",
+      4.8607896576852,
+      0.436891371920846,
+      8
+    ],
+    [
+      "Milgrom, 2015b",
+      0.566499508697449,
+      0.308024004109125,
+      9
+    ],
+    [
+      "Milgrom, 2016",
+      0.828511190386603,
+      0.318366876910328,
+      12
+    ],
+    [
+      "Otu, 2023",
+      1.87666107872929,
+      0.244307681501427,
+      10
+    ]
+  ]
+}
