@@ -1,0 +1,7 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {reportNarratives} from '../js/report-narratives.mjs';import {emptyProject,analyzeProject,reportHTML} from '../js/project.mjs';
+const settings={outcome:'Depression',scale:'Hedges g',reference:.3,confirmed:true,prior:{mean:0,sd:1,tau:.2}};
+const base={included:2,inventory:3,verified:2,heterogeneity:{I2:null,tau2DL:null},methodological:{assessed:0,eligible:2},bayesian:null};
+test('null crossing and missing quality are stated',()=>{const r=reportNarratives({...base,fixedEffect:{mean:.1,ci:[-.2,.4],p:.5}},settings);assert.match(r.plain.join(' '),/includes no effect/);assert.match(r.clinical.join(' '),/certainty cannot be established/);});
+test('negative estimates are not called benefits',()=>{const r=reportNarratives({...base,fixedEffect:{mean:-.5,ci:[-.8,-.2],p:.001}},settings);assert.match(r.plain.join(' '),/negative side/);assert.doesNotMatch(r.plain.join(' '),/demonstrates improvement/);});
+test('no estimates handled',()=>assert.match(reportNarratives(base,settings).plain.join(' '),/insufficient compatible/));
+test('both narratives and metric table exported',()=>{const p={...emptyProject(),settings,studies:[{id:'A',statistics:{effect:.5,se:.2},verification:{confirmed:true,locator:'p4',reviewer:'test',timepoint:'8 weeks',comparison:'A vs B',outcome:settings.outcome,scale:settings.scale}}]};const h=reportHTML(analyzeProject(p));for(const s of ['Plain-language summary','Clinical interpretation','Statistical summary','No AI service used'])assert.ok(h.includes(s));});
