@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {chunkPages,rank,packets,statisticalCandidates,riskNorms} from '../js/retrieval.mjs';
+const pages=[{page:1,text:'Background on depression. Participants were randomized by computer generated sequence.'},{page:2,text:'Outcome effect size 0.5, p = .01, 95% CI [0.1, 0.9]. N = 40. The assessor was blinded.'},{page:3,text:''}];
+test('ranking identifies relevant page',()=>assert.equal(rank(chunkPages(pages),'randomized computer sequence')[0].page,1));
+test('no fabricated hits',()=>assert.deepEqual(rank(chunkPages(pages),'unfindableword'),[]));
+test('chunks preserve exact page offsets',()=>{const p={page:4,text:'abcdef '.repeat(500)};for(const c of chunkPages([p]))assert.equal(c.text,p.text.slice(c.start,c.end));});
+test('body criteria withheld',()=>{const p=packets(pages,[{id:'heterogeneity',level:'body'}])[0];assert.equal(p.passages.length,0);assert.equal(p.status,'requires evidence body');});
+test('p and CI candidates preserve location',()=>{const a=statisticalCandidates(pages);assert.ok(a.some(x=>x.type==='p-value'&&x.page===2&&x.match==='p = .01'));assert.ok(a.some(x=>x.type==='confidence interval'));assert.ok(a.every(x=>x.status==='unverified'));});
+test('inequality p preserved',()=>assert.equal(statisticalCandidates([{page:1,text:'p < .001'}])[0].match,'p < .001'));
+test('norms compare concentrated and distributed risk',()=>{const a=riskNorms(Array.from({length:16},(_,i)=>i<10?-1:0)),b=riskNorms(Array.from({length:16},(_,i)=>i<2?-5:0));assert.equal(a.L1,b.L1);assert.ok(b.L2>a.L2);assert.equal(b.Linf,1);});
+test('missing norm input rejected',()=>assert.throws(()=>riskNorms(Array(16).fill(null))));
