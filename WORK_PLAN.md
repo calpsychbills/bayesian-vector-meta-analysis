@@ -9,3 +9,6 @@
 8. Published meta-analysis replication, missingness audit and simulation validation.
 9. Weighting research, independent review and manuscript.
 No paid API or server required initially. AI applies study-strength rubric only. No clinical certainty claims before validation.
+
+## Phase 5 update
+Local PDF ingestion, BM25 retrieval, candidate extraction and compact/full evidence export implemented. Next: study-only rubric anchors and applicability rules; verified statistical candidate transfer; real PDF benchmarks; compare full-document and retrieval-assisted AI scoring; report generation. No automatic AI API or statistical acceptance.
