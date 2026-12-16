@@ -1,0 +1,869 @@
+{
+  "seed": 20261215,
+  "K": 30,
+  "trainK": 20,
+  "calibrationN": 200,
+  "testN": 1000,
+  "scenarios": [
+    {
+      "name": "No bias",
+      "scalar": 0,
+      "directional": 0,
+      "tau": 0.2,
+      "noise": 0
+    },
+    {
+      "name": "Scalar bias only",
+      "scalar": 0.6,
+      "directional": 0,
+      "tau": 0.2,
+      "noise": 0
+    },
+    {
+      "name": "Stable directional bias",
+      "scalar": 0.6,
+      "directional": 0.9,
+      "tau": 0.2,
+      "noise": 0
+    },
+    {
+      "name": "Noisy directional profile",
+      "scalar": 0.6,
+      "directional": 0.9,
+      "tau": 0.2,
+      "noise": 0.4
+    },
+    {
+      "name": "High heterogeneity",
+      "scalar": 0.6,
+      "directional": 0.9,
+      "tau": 0.6,
+      "noise": 0
+    },
+    {
+      "name": "Direction reverses across reviews",
+      "scalar": 0.6,
+      "directional": 0.9,
+      "tau": 0.2,
+      "noise": 0,
+      "reverse": true
+    }
+  ],
+  "results": [
+    {
+      "scenario": "No bias",
+      "tauMode": "DL plug-in",
+      "seed": 20261215,
+      "models": {
+        "DL": {
+          "logPredictiveDensity": -0.24912420971443813,
+          "predictionRMSE": 0.3165364813502223,
+          "meanBias": 0.0009770179458389822,
+          "trueMeanRMSE": 0.061017580019533446,
+          "coverage95": 0.938,
+          "nullFalsePositiveRate": 0.06565656565656566,
+          "nullN": 198
+        },
+        "Bayes": {
+          "logPredictiveDensity": -0.24901310623913708,
+          "predictionRMSE": 0.31651428548753324,
+          "meanBias": 0.00010831896064872256,
+          "trueMeanRMSE": 0.06083077759643623,
+          "coverage95": 0.938,
+          "nullFalsePositiveRate": 0.06565656565656566,
+          "nullN": 198
+        },
+        "scalar": {
+          "logPredictiveDensity": -0.24896989684289322,
+          "predictionRMSE": 0.3165103983541734,
+          "meanBias": 0.0009190804102004261,
+          "trueMeanRMSE": 0.06081617459102983,
+          "coverage95": 0.941,
+          "nullFalsePositiveRate": 0.06060606060606061,
+          "nullN": 198
+        },
+        "vector": {
+          "logPredictiveDensity": -0.2493860945973352,
+          "predictionRMSE": 0.31663402346687625,
+          "meanBias": 0.0005460556237041283,
+          "trueMeanRMSE": 0.06094773235049346,
+          "coverage95": 0.938,
+          "nullFalsePositiveRate": 0.06565656565656566,
+          "nullN": 198
+        }
+      },
+      "vectorMinusScalarLog": {
+        "mean": -0.00041619775444178773,
+        "mcse": 0.000567875989971922,
+        "CI95": [
+          -0.0015292346947867548,
+          0.0006968391859031792
+        ]
+      },
+      "vectorMinusScalarTrueMeanSquaredError": {
+        "mean": 0.000016018986780767356,
+        "mcse": 0.000011429308156233458,
+        "CI95": [
+          -0.000006382457205450221,
+          0.000038420430766984936
+        ]
+      },
+      "vectorMinusBayesLog": {
+        "mean": -0.00037298835819770065,
+        "mcse": 0.0005687719733008115,
+        "CI95": [
+          -0.0014877814258672912,
+          0.00074180470947189
+        ]
+      }
+    },
+    {
+      "scenario": "No bias",
+      "tauMode": "oracle",
+      "seed": 20261215,
+      "models": {
+        "DL": {
+          "logPredictiveDensity": -0.24912420971443813,
+          "predictionRMSE": 0.3165364813502223,
+          "meanBias": 0.0009770179458389822,
+          "trueMeanRMSE": 0.061017580019533446,
+          "coverage95": 0.938,
+          "nullFalsePositiveRate": 0.06565656565656566,
+          "nullN": 198
+        },
+        "Bayes": {
+          "logPredictiveDensity": -0.21371106979083912,
+          "predictionRMSE": 0.3165814293910859,
+          "meanBias": 0.0003779793808245295,
+          "trueMeanRMSE": 0.06041838413732719,
+          "coverage95": 0.957,
+          "nullFalsePositiveRate": 0.04040404040404041,
+          "nullN": 198
+        },
+        "scalar": {
+          "logPredictiveDensity": -0.21367442819025817,
+          "predictionRMSE": 0.3165735442878811,
+          "meanBias": -0.0033649229278214414,
+          "trueMeanRMSE": 0.060468843444346554,
+          "coverage95": 0.961,
+          "nullFalsePositiveRate": 0.03535353535353535,
+          "nullN": 198
+        },
+        "vector": {
+          "logPredictiveDensity": -0.21446745898573855,
+          "predictionRMSE": 0.31671723586676326,
+          "meanBias": -0.0035279395976935348,
+          "trueMeanRMSE": 0.060616991566573276,
+          "coverage95": 0.962,
+          "nullFalsePositiveRate": 0.03535353535353535,
+          "nullN": 198
+        }
+      },
+      "vectorMinusScalarLog": {
+        "mean": -0.0007930307954806408,
+        "mcse": 0.00045271963810459545,
+        "CI95": [
+          -0.0016803612861656478,
+          0.00009429969520436624
+        ]
+      },
+      "vectorMinusScalarTrueMeanSquaredError": {
+        "mean": 0.000017938639085120287,
+        "mcse": 0.000011184879395227499,
+        "CI95": [
+          -0.000003983724529525611,
+          0.00003986100269976618
+        ]
+      },
+      "vectorMinusBayesLog": {
+        "mean": -0.0007563891948999694,
+        "mcse": 0.0004537535332665879,
+        "CI95": [
+          -0.0016457461201024818,
+          0.00013296773030254283
+        ]
+      }
+    },
+    {
+      "scenario": "Scalar bias only",
+      "tauMode": "DL plug-in",
+      "seed": 20262224,
+      "models": {
+        "DL": {
+          "logPredictiveDensity": -0.30957420876221253,
+          "predictionRMSE": 0.3363067917560874,
+          "meanBias": 0.27178858787700294,
+          "trueMeanRMSE": 0.27965622590481515,
+          "coverage95": 0.026,
+          "nullFalsePositiveRate": 0.9786096256684492,
+          "nullN": 187
+        },
+        "Bayes": {
+          "logPredictiveDensity": -0.30926300541220875,
+          "predictionRMSE": 0.3362135287323729,
+          "meanBias": 0.2694222099115178,
+          "trueMeanRMSE": 0.27728383293725906,
+          "coverage95": 0.029,
+          "nullFalsePositiveRate": 0.9786096256684492,
+          "nullN": 187
+        },
+        "scalar": {
+          "logPredictiveDensity": -0.2463659897557797,
+          "predictionRMSE": 0.3205679492442481,
+          "meanBias": -0.004584642027184457,
+          "trueMeanRMSE": 0.06231935531528377,
+          "coverage95": 0.953,
+          "nullFalsePositiveRate": 0.058823529411764705,
+          "nullN": 187
+        },
+        "vector": {
+          "logPredictiveDensity": -0.24657794077133935,
+          "predictionRMSE": 0.3208028865535278,
+          "meanBias": -0.004574957693248489,
+          "trueMeanRMSE": 0.06228741751439552,
+          "coverage95": 0.951,
+          "nullFalsePositiveRate": 0.058823529411764705,
+          "nullN": 187
+        }
+      },
+      "vectorMinusScalarLog": {
+        "mean": -0.00021195101555950384,
+        "mcse": 0.0004313676767486984,
+        "CI95": [
+          -0.0010574316619869528,
+          0.0006335296308679451
+        ]
+      },
+      "vectorMinusScalarTrueMeanSquaredError": {
+        "mean": -0.000003979666299962192,
+        "mcse": 0.000010200451197889046,
+        "CI95": [
+          -0.00002397255064782472,
+          0.000016013218047900337
+        ]
+      },
+      "vectorMinusBayesLog": {
+        "mean": 0.06268506464086981,
+        "mcse": 0.004328585777950589,
+        "CI95": [
+          0.05420103651608666,
+          0.07116909276565297
+        ]
+      }
+    },
+    {
+      "scenario": "Scalar bias only",
+      "tauMode": "oracle",
+      "seed": 20262224,
+      "models": {
+        "DL": {
+          "logPredictiveDensity": -0.30957420876221253,
+          "predictionRMSE": 0.3363067917560874,
+          "meanBias": 0.27178858787700294,
+          "trueMeanRMSE": 0.27965622590481515,
+          "coverage95": 0.026,
+          "nullFalsePositiveRate": 0.9786096256684492,
+          "nullN": 187
+        },
+        "Bayes": {
+          "logPredictiveDensity": -0.2797695429637676,
+          "predictionRMSE": 0.3362094500372607,
+          "meanBias": 0.269474808476497,
+          "trueMeanRMSE": 0.2772640092110005,
+          "coverage95": 0.019,
+          "nullFalsePositiveRate": 0.9786096256684492,
+          "nullN": 187
+        },
+        "scalar": {
+          "logPredictiveDensity": -0.2174566587065664,
+          "predictionRMSE": 0.32081960475820137,
+          "meanBias": -0.02507391442396905,
+          "trueMeanRMSE": 0.06665435893210891,
+          "coverage95": 0.928,
+          "nullFalsePositiveRate": 0.08021390374331551,
+          "nullN": 187
+        },
+        "vector": {
+          "logPredictiveDensity": -0.2177667842896896,
+          "predictionRMSE": 0.3209785911727502,
+          "meanBias": -0.025259060671701913,
+          "trueMeanRMSE": 0.06672307672374655,
+          "coverage95": 0.923,
+          "nullFalsePositiveRate": 0.0855614973262032,
+          "nullN": 187
+        }
+      },
+      "vectorMinusScalarLog": {
+        "mean": -0.0003101255831228194,
+        "mcse": 0.00036957023863495983,
+        "CI95": [
+          -0.0010344832508473406,
+          0.0004142320846017018
+        ]
+      },
+      "vectorMinusScalarTrueMeanSquaredError": {
+        "mean": 0.000009165402832569471,
+        "mcse": 0.000010360862279067433,
+        "CI95": [
+          -0.000011141887234402697,
+          0.00002947269289954164
+        ]
+      },
+      "vectorMinusBayesLog": {
+        "mean": 0.062002758674077944,
+        "mcse": 0.004328511537405075,
+        "CI95": [
+          0.053518876060764,
+          0.07048664128739189
+        ]
+      }
+    },
+    {
+      "scenario": "Stable directional bias",
+      "tauMode": "DL plug-in",
+      "seed": 20263233,
+      "models": {
+        "DL": {
+          "logPredictiveDensity": -0.6574005308851361,
+          "predictionRMSE": 0.45890051901417567,
+          "meanBias": 0.2745169467389497,
+          "trueMeanRMSE": 0.28999239703712104,
+          "coverage95": 0.192,
+          "nullFalsePositiveRate": 0.7941176470588235,
+          "nullN": 204
+        },
+        "Bayes": {
+          "logPredictiveDensity": -0.6569371005512408,
+          "predictionRMSE": 0.45870988897519355,
+          "meanBias": 0.26960581711253895,
+          "trueMeanRMSE": 0.2850762630216916,
+          "coverage95": 0.205,
+          "nullFalsePositiveRate": 0.7941176470588235,
+          "nullN": 204
+        },
+        "scalar": {
+          "logPredictiveDensity": -0.6264162725507941,
+          "predictionRMSE": 0.44631369177616814,
+          "meanBias": -0.0043931669475126296,
+          "trueMeanRMSE": 0.08962984354699285,
+          "coverage95": 0.953,
+          "nullFalsePositiveRate": 0.05392156862745098,
+          "nullN": 204
+        },
+        "vector": {
+          "logPredictiveDensity": -0.35117265028741806,
+          "predictionRMSE": 0.3173391724296148,
+          "meanBias": -0.011418506804241859,
+          "trueMeanRMSE": 0.062181478642353516,
+          "coverage95": 0.996,
+          "nullFalsePositiveRate": 0.00980392156862745,
+          "nullN": 204
+        }
+      },
+      "vectorMinusScalarLog": {
+        "mean": 0.27524362226337534,
+        "mcse": 0.007214823724367335,
+        "CI95": [
+          0.26110256776361535,
+          0.28938467676313534
+        ]
+      },
+      "vectorMinusScalarTrueMeanSquaredError": {
+        "mean": -0.004166972568108952,
+        "mcse": 0.00031915702583282994,
+        "CI95": [
+          -0.004792520338741299,
+          -0.003541424797476605
+        ]
+      },
+      "vectorMinusBayesLog": {
+        "mean": 0.3057644502638226,
+        "mcse": 0.007669851389838483,
+        "CI95": [
+          0.2907315415397392,
+          0.320797358987906
+        ]
+      }
+    },
+    {
+      "scenario": "Stable directional bias",
+      "tauMode": "oracle",
+      "seed": 20263233,
+      "models": {
+        "DL": {
+          "logPredictiveDensity": -0.6574005308851361,
+          "predictionRMSE": 0.45890051901417567,
+          "meanBias": 0.2745169467389497,
+          "trueMeanRMSE": 0.28999239703712104,
+          "coverage95": 0.192,
+          "nullFalsePositiveRate": 0.7941176470588235,
+          "nullN": 204
+        },
+        "Bayes": {
+          "logPredictiveDensity": -0.8915039756095614,
+          "predictionRMSE": 0.4594111129555021,
+          "meanBias": 0.2736210349371161,
+          "trueMeanRMSE": 0.2898222506178665,
+          "coverage95": 0.067,
+          "nullFalsePositiveRate": 0.9509803921568627,
+          "nullN": 204
+        },
+        "scalar": {
+          "logPredictiveDensity": -0.8218891175014842,
+          "predictionRMSE": 0.44690766458656117,
+          "meanBias": -0.006537180897601379,
+          "trueMeanRMSE": 0.09244513950843701,
+          "coverage95": 0.805,
+          "nullFalsePositiveRate": 0.21568627450980393,
+          "nullN": 204
+        },
+        "vector": {
+          "logPredictiveDensity": -0.2063800756271192,
+          "predictionRMSE": 0.3168380384748226,
+          "meanBias": -0.008385420792761108,
+          "trueMeanRMSE": 0.060788024022359756,
+          "coverage95": 0.958,
+          "nullFalsePositiveRate": 0.07352941176470588,
+          "nullN": 204
+        }
+      },
+      "vectorMinusScalarLog": {
+        "mean": 0.6155090418743661,
+        "mcse": 0.013642714424848108,
+        "CI95": [
+          0.5887693216016637,
+          0.6422487621470684
+        ]
+      },
+      "vectorMinusScalarTrueMeanSquaredError": {
+        "mean": -0.0048509199541913895,
+        "mcse": 0.00035088735059392626,
+        "CI95": [
+          -0.005538659161355485,
+          -0.004163180747027294
+        ]
+      },
+      "vectorMinusBayesLog": {
+        "mean": 0.6851238999824436,
+        "mcse": 0.01449928479133697,
+        "CI95": [
+          0.6567053017914232,
+          0.713542498173464
+        ]
+      }
+    },
+    {
+      "scenario": "Noisy directional profile",
+      "tauMode": "DL plug-in",
+      "seed": 20264242,
+      "models": {
+        "DL": {
+          "logPredictiveDensity": -0.6624494137256813,
+          "predictionRMSE": 0.4592360509713147,
+          "meanBias": 0.26882868224628037,
+          "trueMeanRMSE": 0.286043715241634,
+          "coverage95": 0.209,
+          "nullFalsePositiveRate": 0.7872340425531915,
+          "nullN": 188
+        },
+        "Bayes": {
+          "logPredictiveDensity": -0.6620533620040957,
+          "predictionRMSE": 0.4590440248198626,
+          "meanBias": 0.26412339192686274,
+          "trueMeanRMSE": 0.2813001672225953,
+          "coverage95": 0.223,
+          "nullFalsePositiveRate": 0.7872340425531915,
+          "nullN": 188
+        },
+        "scalar": {
+          "logPredictiveDensity": -0.637424307973371,
+          "predictionRMSE": 0.4495037466914952,
+          "meanBias": -0.0017989925464424919,
+          "trueMeanRMSE": 0.0943184817724972,
+          "coverage95": 0.945,
+          "nullFalsePositiveRate": 0.0425531914893617,
+          "nullN": 188
+        },
+        "vector": {
+          "logPredictiveDensity": -0.4449813579183594,
+          "predictionRMSE": 0.36693210626320705,
+          "meanBias": -0.04813702958099022,
+          "trueMeanRMSE": 0.08790566639651151,
+          "coverage95": 0.962,
+          "nullFalsePositiveRate": 0.031914893617021274,
+          "nullN": 188
+        }
+      },
+      "vectorMinusScalarLog": {
+        "mean": 0.19244295005501205,
+        "mcse": 0.006449616585265882,
+        "CI95": [
+          0.17980170154789094,
+          0.20508419856213317
+        ]
+      },
+      "vectorMinusScalarTrueMeanSquaredError": {
+        "mean": -0.0011685698192541213,
+        "mcse": 0.00037963316694354963,
+        "CI95": [
+          -0.0019126508264634785,
+          -0.000424488812044764
+        ]
+      },
+      "vectorMinusBayesLog": {
+        "mean": 0.2170720040857375,
+        "mcse": 0.006811111418309543,
+        "CI95": [
+          0.2037222257058508,
+          0.23042178246562423
+        ]
+      }
+    },
+    {
+      "scenario": "Noisy directional profile",
+      "tauMode": "oracle",
+      "seed": 20264242,
+      "models": {
+        "DL": {
+          "logPredictiveDensity": -0.6624494137256813,
+          "predictionRMSE": 0.4592360509713147,
+          "meanBias": 0.26882868224628037,
+          "trueMeanRMSE": 0.286043715241634,
+          "coverage95": 0.209,
+          "nullFalsePositiveRate": 0.7872340425531915,
+          "nullN": 188
+        },
+        "Bayes": {
+          "logPredictiveDensity": -0.8968057433671867,
+          "predictionRMSE": 0.46000907702888827,
+          "meanBias": 0.26762001493225335,
+          "trueMeanRMSE": 0.2857453584067139,
+          "coverage95": 0.075,
+          "nullFalsePositiveRate": 0.9361702127659575,
+          "nullN": 188
+        },
+        "scalar": {
+          "logPredictiveDensity": -0.847686333117178,
+          "predictionRMSE": 0.4505696986225613,
+          "meanBias": 0.0061531433600681106,
+          "trueMeanRMSE": 0.09787106936756196,
+          "coverage95": 0.803,
+          "nullFalsePositiveRate": 0.18617021276595744,
+          "nullN": 188
+        },
+        "vector": {
+          "logPredictiveDensity": -0.4224847732060356,
+          "predictionRMSE": 0.3677106165409044,
+          "meanBias": -0.038095855433676364,
+          "trueMeanRMSE": 0.08406992008985226,
+          "coverage95": 0.86,
+          "nullFalsePositiveRate": 0.07446808510638298,
+          "nullN": 188
+        }
+      },
+      "vectorMinusScalarLog": {
+        "mean": 0.425201559911142,
+        "mcse": 0.013372776998983975,
+        "CI95": [
+          0.39899091699313344,
+          0.45141220282915057
+        ]
+      },
+      "vectorMinusScalarTrueMeanSquaredError": {
+        "mean": -0.0025109947552359887,
+        "mcse": 0.000413655931884355,
+        "CI95": [
+          -0.0033217603817293244,
+          -0.001700229128742653
+        ]
+      },
+      "vectorMinusBayesLog": {
+        "mean": 0.4743209701611519,
+        "mcse": 0.013790614994157133,
+        "CI95": [
+          0.4472913647726039,
+          0.5013505755496999
+        ]
+      }
+    },
+    {
+      "scenario": "High heterogeneity",
+      "tauMode": "DL plug-in",
+      "seed": 20265251,
+      "models": {
+        "DL": {
+          "logPredictiveDensity": -1.1607604358783485,
+          "predictionRMSE": 0.7399527336366685,
+          "meanBias": 0.26974659775247123,
+          "trueMeanRMSE": 0.3121612369629796,
+          "coverage95": 0.592,
+          "nullFalsePositiveRate": 0.3827751196172249,
+          "nullN": 209
+        },
+        "Bayes": {
+          "logPredictiveDensity": -1.1595917985132296,
+          "predictionRMSE": 0.7391401998898612,
+          "meanBias": 0.2566487638011775,
+          "trueMeanRMSE": 0.2990009517340914,
+          "coverage95": 0.614,
+          "nullFalsePositiveRate": 0.37320574162679426,
+          "nullN": 209
+        },
+        "scalar": {
+          "logPredictiveDensity": -1.1466711105921932,
+          "predictionRMSE": 0.7303024814759107,
+          "meanBias": 0.022152666099599563,
+          "trueMeanRMSE": 0.1532977442648793,
+          "coverage95": 0.94,
+          "nullFalsePositiveRate": 0.05263157894736842,
+          "nullN": 209
+        },
+        "vector": {
+          "logPredictiveDensity": -1.0404281581811696,
+          "predictionRMSE": 0.6581718344881593,
+          "meanBias": 0.01608170725138541,
+          "trueMeanRMSE": 0.13650249565286668,
+          "coverage95": 0.969,
+          "nullFalsePositiveRate": 0.023923444976076555,
+          "nullN": 209
+        }
+      },
+      "vectorMinusScalarLog": {
+        "mean": 0.10624295241102401,
+        "mcse": 0.004902636444041971,
+        "CI95": [
+          0.09663378498070174,
+          0.11585211984134627
+        ]
+      },
+      "vectorMinusScalarTrueMeanSquaredError": {
+        "mean": -0.004867267077239472,
+        "mcse": 0.0006411544722900031,
+        "CI95": [
+          -0.006123929842927879,
+          -0.003610604311551066
+        ]
+      },
+      "vectorMinusBayesLog": {
+        "mean": 0.11916364033206041,
+        "mcse": 0.005101099066128237,
+        "CI95": [
+          0.10916548616244906,
+          0.12916179450167176
+        ]
+      }
+    },
+    {
+      "scenario": "High heterogeneity",
+      "tauMode": "oracle",
+      "seed": 20265251,
+      "models": {
+        "DL": {
+          "logPredictiveDensity": -1.1607604358783485,
+          "predictionRMSE": 0.7399527336366685,
+          "meanBias": 0.26974659775247123,
+          "trueMeanRMSE": 0.3121612369629796,
+          "coverage95": 0.592,
+          "nullFalsePositiveRate": 0.3827751196172249,
+          "nullN": 209
+        },
+        "Bayes": {
+          "logPredictiveDensity": -1.1285209357433137,
+          "predictionRMSE": 0.7392428592673163,
+          "meanBias": 0.25928261460086954,
+          "trueMeanRMSE": 0.30148770539860154,
+          "coverage95": 0.556,
+          "nullFalsePositiveRate": 0.46411483253588515,
+          "nullN": 209
+        },
+        "scalar": {
+          "logPredictiveDensity": -1.1136559563910036,
+          "predictionRMSE": 0.7302906190327559,
+          "meanBias": 0.009542844984138278,
+          "trueMeanRMSE": 0.15248619001648622,
+          "coverage95": 0.933,
+          "nullFalsePositiveRate": 0.06698564593301436,
+          "nullN": 209
+        },
+        "vector": {
+          "logPredictiveDensity": -0.9970132073636431,
+          "predictionRMSE": 0.6581865800433592,
+          "meanBias": 0.0034975773683862624,
+          "trueMeanRMSE": 0.13591237264038142,
+          "coverage95": 0.962,
+          "nullFalsePositiveRate": 0.0430622009569378,
+          "nullN": 209
+        }
+      },
+      "vectorMinusScalarLog": {
+        "mean": 0.11664274902736017,
+        "mcse": 0.0050635549548688165,
+        "CI95": [
+          0.1067181813158173,
+          0.12656731673890306
+        ]
+      },
+      "vectorMinusScalarTrueMeanSquaredError": {
+        "mean": -0.004779865109006082,
+        "mcse": 0.0006703740447015807,
+        "CI95": [
+          -0.00609379823662118,
+          -0.0034659319813909843
+        ]
+      },
+      "vectorMinusBayesLog": {
+        "mean": 0.13150772837967148,
+        "mcse": 0.005303487692577526,
+        "CI95": [
+          0.12111289250221953,
+          0.14190256425712344
+        ]
+      }
+    },
+    {
+      "scenario": "Direction reverses across reviews",
+      "tauMode": "DL plug-in",
+      "seed": 20266260,
+      "models": {
+        "DL": {
+          "logPredictiveDensity": -0.6652329959722768,
+          "predictionRMSE": 0.4598311349182227,
+          "meanBias": 0.27025966799396445,
+          "trueMeanRMSE": 0.28670533586995955,
+          "coverage95": 0.198,
+          "nullFalsePositiveRate": 0.7554347826086957,
+          "nullN": 184
+        },
+        "Bayes": {
+          "logPredictiveDensity": -0.6648576277682251,
+          "predictionRMSE": 0.45964024312517626,
+          "meanBias": 0.2655223918207772,
+          "trueMeanRMSE": 0.28191420041521786,
+          "coverage95": 0.21,
+          "nullFalsePositiveRate": 0.7554347826086957,
+          "nullN": 184
+        },
+        "scalar": {
+          "logPredictiveDensity": -0.632344098130193,
+          "predictionRMSE": 0.4475630288395001,
+          "meanBias": 0.007786935784362174,
+          "trueMeanRMSE": 0.0919855824238775,
+          "coverage95": 0.952,
+          "nullFalsePositiveRate": 0.03804347826086957,
+          "nullN": 184
+        },
+        "vector": {
+          "logPredictiveDensity": -0.6316731529594612,
+          "predictionRMSE": 0.44761662365595883,
+          "meanBias": 0.00714864396253905,
+          "trueMeanRMSE": 0.09195984629264194,
+          "coverage95": 0.949,
+          "nullFalsePositiveRate": 0.04891304347826087,
+          "nullN": 184
+        }
+      },
+      "vectorMinusScalarLog": {
+        "mean": 0.0006709451707321808,
+        "mcse": 0.0005915174639662064,
+        "CI95": [
+          -0.0004884290586415839,
+          0.0018303194001059455
+        ]
+      },
+      "vectorMinusScalarTrueMeanSquaredError": {
+        "mean": -0.000004734043693642325,
+        "mcse": 0.000025625408218480614,
+        "CI95": [
+          -0.000054959843801864325,
+          0.000045491756414579676
+        ]
+      },
+      "vectorMinusBayesLog": {
+        "mean": 0.03318447480876545,
+        "mcse": 0.002484235289736035,
+        "CI95": [
+          0.02831537364088282,
+          0.038053575976648074
+        ]
+      }
+    },
+    {
+      "scenario": "Direction reverses across reviews",
+      "tauMode": "oracle",
+      "seed": 20266260,
+      "models": {
+        "DL": {
+          "logPredictiveDensity": -0.6652329959722768,
+          "predictionRMSE": 0.4598311349182227,
+          "meanBias": 0.27025966799396445,
+          "trueMeanRMSE": 0.28670533586995955,
+          "coverage95": 0.198,
+          "nullFalsePositiveRate": 0.7554347826086957,
+          "nullN": 184
+        },
+        "Bayes": {
+          "logPredictiveDensity": -0.8993234182873473,
+          "predictionRMSE": 0.4599579630822148,
+          "meanBias": 0.2661735874841489,
+          "trueMeanRMSE": 0.28333515632756295,
+          "coverage95": 0.065,
+          "nullFalsePositiveRate": 0.9456521739130435,
+          "nullN": 184
+        },
+        "scalar": {
+          "logPredictiveDensity": -0.8308832980037905,
+          "predictionRMSE": 0.447820827309857,
+          "meanBias": -0.0029885246689412147,
+          "trueMeanRMSE": 0.09392714169732269,
+          "coverage95": 0.809,
+          "nullFalsePositiveRate": 0.17391304347826086,
+          "nullN": 184
+        },
+        "vector": {
+          "logPredictiveDensity": -0.8302831961044338,
+          "predictionRMSE": 0.44796790403423586,
+          "meanBias": -0.0031406060532365733,
+          "trueMeanRMSE": 0.09411654230632778,
+          "coverage95": 0.812,
+          "nullFalsePositiveRate": 0.17391304347826086,
+          "nullN": 184
+        }
+      },
+      "vectorMinusScalarLog": {
+        "mean": 0.0006001018993555926,
+        "mcse": 0.0012913594891877905,
+        "CI95": [
+          -0.0019309626994524769,
+          0.003131166498163662
+        ]
+      },
+      "vectorMinusScalarTrueMeanSquaredError": {
+        "mean": 0.00003561558826983963,
+        "mcse": 0.000027806274076564857,
+        "CI95": [
+          -0.00001888470892022749,
+          0.00009011588545990675
+        ]
+      },
+      "vectorMinusBayesLog": {
+        "mean": 0.06904022218291264,
+        "mcse": 0.005185135651550549,
+        "CI95": [
+          0.05887735630587357,
+          0.07920308805995172
+        ]
+      }
+    }
+  ],
+  "notes": [
+    "M1 DL; M2 conditional Bayesian common intercept; M3 M2 + scalar bias score; M4 candidate directional methodological profile model adding centered 16-coordinate contrast vector with regularizing normal priors. All M2–M4 share the same heterogeneity value (DL fitted on training data or oracle). Priors N(0,1) on review mean and coefficients; known sampling SE. Calibration posterior updated using training studies of each test review; all methods use identical held-out studies. No held-out outcome, p-value, or effect-dependent feature used in prediction.",
+    "Synthetic ordinal profile with heterogeneous family rates; positive scores are magnitude of bias deductions. Calibration and evaluation reviews independently drawn within each scenario; no tuning on test reviews. Predictive log density for observed biased studies is not unbiased causal truth; true mean RMSE/coverage measured separately.",
+    "Paired 95% Monte Carlo intervals conditional on one calibration set per scenario. No multiplicity adjustment, no clinical superiority inference. Simulation constructed so directional signal can favor candidate model, scalar/no-bias/reversing scenarios serve as controls. Complete synthetic profiles, not validation of missing real data; M4 candidate tests only methodological subvector geometry, not full original five-axis vector."
+  ],
+  "checks": [
+    "Cholesky known matrix",
+    "Scalar nested in vector",
+    "Normal-normal intercept formula",
+    "Held-out outcomes do not change predictive means or variances"
+  ]
+}
