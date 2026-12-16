@@ -1,0 +1,731 @@
+{
+  "source": "https://www.ptsd.va.gov/professional/articles/article-pdf/id1546436.pdf",
+  "endpoint": "Analysis 2.2.1, clinician-rated PTSD severity post-treatment, PCT minus TF-CBT; positive favors TF-CBT",
+  "rows": [
+    {
+      "id": "Foa 2018",
+      "g": -0.01,
+      "se": 0.136,
+      "l": -0.28,
+      "u": 0.26,
+      "n": 216,
+      "higher": true,
+      "rob": {
+        "randomization": "L",
+        "concealment": "L",
+        "participantPersonnel": "H",
+        "assessor": "L",
+        "attrition": "U",
+        "reporting": "L"
+      },
+      "rubric": [
+        0,
+        0,
+        0,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "coverage": 5,
+      "bmin": 0,
+      "bmax": 0.6875,
+      "p": 0.9413847001773905,
+      "power": 0.31258907643424805,
+      "studyBayes": {
+        "mean": -0.009818398894055547,
+        "sd": 0.13475945456421656,
+        "Ppositive": 0.47095920879280095,
+        "Pgt02": 0.05973707857291799
+      },
+      "looDelta": 0.055419298496483305,
+      "absLoo": 0.055419298496483305,
+      "resid": 1.030965300325234,
+      "d4": 3.0134987966531805,
+      "d5": [
+        3.0134987966531805,
+        3.078477820591633
+      ],
+      "weight": 0.14441229830438776
+    },
+    {
+      "id": "McDonagh 2005",
+      "g": -0.23,
+      "se": 0.28,
+      "l": -0.78,
+      "u": 0.32,
+      "n": 51,
+      "higher": false,
+      "rob": {
+        "randomization": "H",
+        "concealment": "U",
+        "participantPersonnel": "H",
+        "assessor": "L",
+        "attrition": "U",
+        "reporting": "U"
+      },
+      "rubric": [
+        0,
+        null,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "coverage": 3,
+      "bmin": 0,
+      "bmax": 0.8125,
+      "p": 0.4114020752994123,
+      "power": 0.11018621107643001,
+      "studyBayes": {
+        "mean": -0.21327893175074183,
+        "sd": 0.2696299255199709,
+        "Ppositive": 0.21447013188626796,
+        "Pgt02": 0.06266707572778651
+      },
+      "looDelta": 0.052512888529736956,
+      "absLoo": 0.052512888529736956,
+      "resid": 1.364507063051868,
+      "d4": 1.4703117873518963,
+      "d5": [
+        1.4703117873518963,
+        1.630235396030393
+      ],
+      "weight": 0.09183307930232532
+    },
+    {
+      "id": "NCT00607815",
+      "g": 0.67,
+      "se": 0.232,
+      "l": 0.22,
+      "u": 1.12,
+      "n": 79,
+      "higher": false,
+      "rob": {
+        "randomization": "L",
+        "concealment": "L",
+        "participantPersonnel": "H",
+        "assessor": "L",
+        "attrition": "U",
+        "reporting": "L"
+      },
+      "rubric": [
+        0,
+        0,
+        0,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "coverage": 5,
+      "bmin": 0,
+      "bmax": 0.6875,
+      "p": 0.003877981427575783,
+      "power": 0.13851128223230136,
+      "studyBayes": {
+        "mean": 0.6357797886554112,
+        "sd": 0.22599765995548826,
+        "Ppositive": 0.9975474890014177,
+        "Pgt02": 0.9730879952300526
+      },
+      "looDelta": -0.042570865424109094,
+      "absLoo": 0.042570865424109094,
+      "resid": 0.9262757999444577,
+      "d4": 1.0902696495602682,
+      "d5": [
+        1.0902696495602682,
+        1.2587845737840588
+      ],
+      "weight": 0.10795898516516743
+    },
+    {
+      "id": "Rauch 2015",
+      "g": 2.1,
+      "se": 0.5,
+      "l": 1.12,
+      "u": 3.08,
+      "n": 26,
+      "higher": false,
+      "rob": {
+        "randomization": "L",
+        "concealment": "L",
+        "participantPersonnel": "H",
+        "assessor": "L",
+        "attrition": "H",
+        "reporting": "L"
+      },
+      "rubric": [
+        0,
+        0,
+        0,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        -3,
+        null,
+        null
+      ],
+      "coverage": 6,
+      "bmin": 0.0375,
+      "bmax": 0.6625,
+      "p": 0.000026708194654778694,
+      "power": 0.06852254476859154,
+      "studyBayes": {
+        "mean": 1.6800000000000002,
+        "sd": 0.4472135954999579,
+        "Ppositive": 0.9999138523638299,
+        "Pgt02": 0.9995324290361014
+      },
+      "looDelta": -0.0801205657198657,
+      "absLoo": 0.0801205657198657,
+      "resid": 3.0642011665020887,
+      "d4": 3.9497558485381843,
+      "d5": [
+        3.9497558485381843,
+        3.994860013242926
+      ],
+      "weight": 0.04495079368874215
+    },
+    {
+      "id": "Ready 2018",
+      "g": 0.33,
+      "se": 0.22,
+      "l": -0.1,
+      "u": 0.76,
+      "n": 81,
+      "higher": false,
+      "rob": {
+        "randomization": "H",
+        "concealment": "H",
+        "participantPersonnel": "H",
+        "assessor": "L",
+        "attrition": "L",
+        "reporting": "L"
+      },
+      "rubric": [
+        0,
+        -4,
+        -3,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "coverage": 5,
+      "bmin": 0.0875,
+      "bmax": 0.775,
+      "p": 0.13361445744054157,
+      "power": 0.14871703550373316,
+      "studyBayes": {
+        "mean": 0.31476535673407097,
+        "sd": 0.21486178267511977,
+        "Ppositive": 0.9285349614216234,
+        "Pgt02": 0.7033762114097692
+      },
+      "looDelta": 0.005379835145406631,
+      "absLoo": 0.005379835145406631,
+      "resid": 0.01778729172765632,
+      "d4": 0.6225275816882772,
+      "d5": [
+        0.6225275816882772,
+        0.9223320736915667
+      ],
+      "weight": 0.11231168165969575
+    },
+    {
+      "id": "Resick 2015",
+      "g": 0.21,
+      "se": 0.19,
+      "l": -0.16,
+      "u": 0.58,
+      "n": 108,
+      "higher": true,
+      "rob": {
+        "randomization": "L",
+        "concealment": "L",
+        "participantPersonnel": "H",
+        "assessor": "L",
+        "attrition": "L",
+        "reporting": "L"
+      },
+      "rubric": [
+        0,
+        0,
+        0,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "coverage": 5,
+      "bmin": 0,
+      "bmax": 0.6875,
+      "p": 0.2690456607880021,
+      "power": 0.18341067875775174,
+      "studyBayes": {
+        "mean": 0.20268313869317633,
+        "sd": 0.1866606458232702,
+        "Ppositive": 0.8612245291749394,
+        "Pgt02": 0.5057343983795975
+      },
+      "looDelta": 0.023472837800903867,
+      "absLoo": 0.023472837800903867,
+      "resid": 0.32457439148130957,
+      "d4": 0.5666620761131537,
+      "d5": [
+        0.5666620761131537,
+        0.8467328994135719
+      ],
+      "weight": 0.12361357457400823
+    },
+    {
+      "id": "Schnurr 2007",
+      "g": 0.43,
+      "se": 0.12,
+      "l": 0.19,
+      "u": 0.67,
+      "n": 284,
+      "higher": true,
+      "rob": {
+        "randomization": "L",
+        "concealment": "L",
+        "participantPersonnel": "H",
+        "assessor": "L",
+        "attrition": "U",
+        "reporting": "L"
+      },
+      "rubric": [
+        0,
+        0,
+        0,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "coverage": 5,
+      "bmin": 0,
+      "bmax": 0.6875,
+      "p": 0.00033931383912744195,
+      "power": 0.3847911223002105,
+      "studyBayes": {
+        "mean": 0.4238958990536278,
+        "sd": 0.11914522061843064,
+        "Ppositive": 0.9998129791215216,
+        "Pgt02": 0.9698904394437382
+      },
+      "looDelta": -0.007509720183941082,
+      "absLoo": 0.007509720183941082,
+      "resid": 0.33596911389813455,
+      "d4": 2.5691248740036734,
+      "d5": [
+        2.5691248740036734,
+        2.64504315894256
+      ],
+      "weight": 0.15029622398628192
+    },
+    {
+      "id": "Sloan 2018",
+      "g": 0.2,
+      "se": 0.22,
+      "l": -0.23,
+      "u": 0.63,
+      "n": 198,
+      "higher": true,
+      "rob": {
+        "randomization": "L",
+        "concealment": "L",
+        "participantPersonnel": "H",
+        "assessor": "L",
+        "attrition": "U",
+        "reporting": "L"
+      },
+      "rubric": [
+        0,
+        0,
+        0,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "coverage": 5,
+      "bmin": 0,
+      "bmax": 0.6875,
+      "p": 0.36330208010452014,
+      "power": 0.14871703550373316,
+      "studyBayes": {
+        "mean": 0.19076688286913393,
+        "sd": 0.21486178267511977,
+        "Ppositive": 0.8126916316873853,
+        "Pgt02": 0.482861720179916
+      },
+      "looDelta": 0.021755273067430803,
+      "absLoo": 0.021755273067430803,
+      "resid": 0.3366450205066295,
+      "d4": 0.6488898505356694,
+      "d5": [
+        0.6488898505356694,
+        0.9038300352237958
+      ],
+      "weight": 0.11231168165969575
+    },
+    {
+      "id": "Suris 2013",
+      "g": 0.26,
+      "se": 0.22,
+      "l": -0.17,
+      "u": 0.69,
+      "n": 86,
+      "higher": false,
+      "rob": {
+        "randomization": "L",
+        "concealment": "L",
+        "participantPersonnel": "H",
+        "assessor": "L",
+        "attrition": "H",
+        "reporting": "L"
+      },
+      "rubric": [
+        0,
+        0,
+        0,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        0,
+        null,
+        null,
+        null,
+        -3,
+        null,
+        null
+      ],
+      "coverage": 6,
+      "bmin": 0.0375,
+      "bmax": 0.6625,
+      "p": 0.23727796949919489,
+      "power": 0.14871703550373316,
+      "studyBayes": {
+        "mean": 0.2479969477298741,
+        "sd": 0.21486178267511977,
+        "Ppositive": 0.8757941724227787,
+        "Pgt02": 0.5883821113587859
+      },
+      "looDelta": 0.014393289789261354,
+      "absLoo": 0.014393289789261354,
+      "resid": 0.1730608763984976,
+      "d4": 0.48748530635283976,
+      "d5": [
+        0.48748530635283976,
+        0.7719955869404961
+      ],
+      "weight": 0.11231168165969575
+    }
+  ],
+  "full": {
+    "k": 9,
+    "tau2": 0.08613029318078526,
+    "Q": 25.83020698330165,
+    "I2": 69.02850989474561,
+    "mu": 0.3234759110702446,
+    "se": 0.12291998804631366,
+    "CI": [
+      0.08255715961903948,
+      0.5643946625214498
+    ],
+    "weight": [
+      0.14441229830438776,
+      0.09183307930232532,
+      0.10795898516516743,
+      0.04495079368874215,
+      0.11231168165969575,
+      0.12361357457400823,
+      0.15029622398628192,
+      0.11231168165969575,
+      0.11231168165969575
+    ],
+    "bayes": {
+      "mean": 0.31866115658090977,
+      "sd": 0.12200176145026112,
+      "CrI": [
+        0.07954209620181019,
+        0.5577802169600093
+      ],
+      "Ppositive": 0.9954984481176725,
+      "Pgt02": 0.8346285051354585,
+      "stressCoefficient": 0.6943831850256587
+    }
+  },
+  "higher": {
+    "k": 4,
+    "tau2": 0.024372621752588364,
+    "Q": 5.921244442108662,
+    "I2": 49.33497460997159,
+    "mu": 0.21509763903331022,
+    "se": 0.11222763505409439,
+    "CI": [
+      -0.004864485477852842,
+      0.4350597635444733
+    ],
+    "weight": [
+      0.2938056218024905,
+      0.2082767656637261,
+      0.324843704153026,
+      0.17307390838075742
+    ],
+    "bayes": {
+      "mean": 0.21242217282995124,
+      "sd": 0.11152748606770883,
+      "CrI": [
+        -0.006167684873259638,
+        0.4310120305331621
+      ],
+      "Ppositive": 0.9715880613070861,
+      "Pgt02": 0.5443434001371263,
+      "stressCoefficient": 0.6789486136478492
+    }
+  },
+  "fullAlt": {
+    "k": 9,
+    "tau2": 0.07689212937146579,
+    "Q": 25.999651681396934,
+    "I2": 69.23035701388224,
+    "mu": 0.31607156896311805,
+    "se": 0.1164346393479619,
+    "CI": [
+      0.08786386748812924,
+      0.5442792704381069
+    ],
+    "weight": [
+      0.14212486741715452,
+      0.08730014389628814,
+      0.10371348436705884,
+      0.04147247370610246,
+      0.1082033269615534,
+      0.11998203162913,
+      0.14850157766532868,
+      0.1404987673958305,
+      0.1082033269615534
+    ],
+    "bayes": {
+      "mean": 0.31184389342893404,
+      "sd": 0.11565332102517596,
+      "CrI": [
+        0.08516754773914606,
+        0.538520239118722
+      ],
+      "Ppositive": 0.9964949406339367,
+      "Pgt02": 0.8332434039948883,
+      "stressCoefficient": 0.6947200764680065
+    }
+  },
+  "highAlt": {
+    "k": 4,
+    "tau2": 0.019978868577742732,
+    "Q": 5.9421767690765215,
+    "I2": 49.51345076753359,
+    "mu": 0.21436561495397863,
+    "se": 0.10092432754467803,
+    "CI": [
+      0.016557566242201283,
+      0.412173663665756
+    ],
+    "weight": [
+      0.26473696381221107,
+      0.18163205051515768,
+      0.296278508040832,
+      0.2573524776317992
+    ],
+    "bayes": {
+      "mean": 0.21220416279221188,
+      "sd": 0.10041422758996821,
+      "CrI": [
+        0.015395891628067426,
+        0.40901243395635634
+      ],
+      "Ppositive": 0.9827119907642299,
+      "Pgt02": 0.548367657237109,
+      "stressCoefficient": 0.6805679257420382
+    }
+  },
+  "centroid": [
+    0.4400000000000001,
+    0.2622523274189355,
+    0.18268466912008144,
+    0.2353333333333333
+  ],
+  "scale": [
+    0.6337717780610516,
+    0.2818614816989955,
+    0.09511654027879206,
+    0.1043413202480739
+  ],
+  "meanBmin": 0.018055555555555557,
+  "meanBmax": 0.7055555555555555,
+  "coverage": 0.3125,
+  "geometryComparison": {
+    "residual": 0.9000000000000001,
+    "fourD": 0.6333333333333334,
+    "weight": -0.45769286494404704,
+    "fiveDConservativeRankEnvelope": {
+      "min": 0.5333333333333333,
+      "max": 0.75,
+      "intervalConsistentRankOrders": 24,
+      "warning": "Outer bound; order constraints from marginal distances only, not all orders necessarily attainable jointly."
+    }
+  },
+  "notes": [
+    "Sloan 2018 SE 0.22 in Analysis 2.2 and 0.14 in 4.2; retain both without asserting correction.",
+    "Conventional DL with printed precise SE and two-digit SMD; Bayesian N(0,1) conditional on estimated DL tau, not full Bayesian and not bias-adjusted.",
+    "Provisional rubric zero design/assessor/comparator, low-risk randomization/assignment mapping, Ready randomization -4, concealment -3; Rauch and Suris analysis -3 for completers/exclusions under intended assignment estimand; other items null. Not a blinded independent rating. Unknown range [-5,0].",
+    "p and power for reference SMD .20 are deterministic functions of g/SE and SE; geometry uses standardization on same dataset; d5 interval treats B on natural [0,1] scale, not a fitted predictor. LOO influence is internal diagnostic, not truth.",
+    "Full Bayesian sensitivity numerically integrates tau with half-normal priors; N(0,1) on mu. The primary half-normal scale .5 and range .2–1 are exploratory, not chosen prospectively. No bias adjustment; quadrature grid check halved step and increased endpoint, matching displayed precision.",
+    "Provisional rubric based on review judgments and descriptions, not independent rater data; non-masking in psychotherapy alone does not justify an exact penalty. Reference power for SMD .20 chosen to match review threshold, not retrospective observed power.",
+    "Study-level posterior means/probabilities from independent N(0,1) priors, not hierarchical shrinkage or vector-adjustment; descriptive probabilities conditional on rounded source SEs."
+  ],
+  "bayesianMarginalizedTau": [
+    {
+      "priorTau": "half-normal(0.2)",
+      "mean": 0.30358118237654386,
+      "CrI": [
+        0.10135169604197358,
+        0.5324314337759972
+      ],
+      "Ppositive": 0.9967379318273516,
+      "Pgt02": 0.8493350538331159,
+      "meanTau": 0.21077968003286562
+    },
+    {
+      "priorTau": "half-normal(0.5)",
+      "mean": 0.32191688952279146,
+      "CrI": [
+        0.049338276284203175,
+        0.6385023417475111
+      ],
+      "Ppositive": 0.9866365665724636,
+      "Pgt02": 0.8275079069142166,
+      "meanTau": 0.3304429764680601
+    },
+    {
+      "priorTau": "half-normal(1)",
+      "mean": 0.3275359840331791,
+      "CrI": [
+        0.021270969145774643,
+        0.6817002635860092
+      ],
+      "Ppositive": 0.9800403853530016,
+      "Pgt02": 0.818041128306915,
+      "meanTau": 0.38061703395671376
+    }
+  ],
+  "bayesianMarginalizedTauGridCheck": {
+    "priorTau": "half-normal(0.5)",
+    "mean": 0.3219168895227903,
+    "CrI": [
+      0.049338276284203175,
+      0.6385023417475111
+    ],
+    "Ppositive": 0.9866365665724636,
+    "Pgt02": 0.8275079069142166,
+    "meanTau": 0.3304430053597386
+  },
+  "bayesianMarginalizedTauHigher": {
+    "priorTau": "half-normal(0.5)",
+    "mean": 0.20922984771906347,
+    "CrI": [
+      -0.10023765801619788,
+      0.5010497864914498
+    ],
+    "Ppositive": 0.9353139234061124,
+    "Pgt02": 0.5426397252130245,
+    "meanTau": 0.21433471694659234
+  },
+  "protocol": {
+    "primary": "Across independent held-out reviews, compare conventional meta-analysis and matched Bayesian model with/without validated vector predictors; compare out-of-sample log predictive density paired at review level; bootstrap clusters by review, report uncertainty and paired differences. Prospective simulation with known effects: RMSE, signed bias, interval coverage, and false positive rate; compare matched priors/model, only vector term differs.",
+    "secondary": "Study ratings: independently rate same outcome using both instruments, blind raters to outcome and each other's assessment where feasible; report agreement per comparable ordinal domain (weighted kappa, raw agreement); ICC only for continuous ratings of same construct. Bias classification against independently adjudicated reference: AUC plus calibration if predicted probabilities, use held-out reviews. Review-based quality subset is not independent gold standard.",
+    "pooled": "Published estimates are reconstruction targets, not truth. Paired differences with clustered uncertainty, equivalence margin prespecified based on outcome scale, not significance-of-separate-estimates. With five reviews only exploratory. Do not train on the evaluation reviews or use outcome-derived p/power as independent replication evidence."
+  },
+  "stressExample": {
+    "lambda": 0.3,
+    "conditionalPosteriorMeanEnvelope": [
+      0.11034620107321216,
+      0.5269761120886074
+    ]
+  }
+}
